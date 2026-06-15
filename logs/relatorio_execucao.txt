@@ -1,0 +1,35 @@
+====================================================
+RELATÓRIO OPERACIONAL - INFRAESTRUTURA IOT
+Data/Hora: 2026-06-15 17:41:59
+Projeto: Monitoramento de Sensores IoT
+Aluno: Felipe Ern
+====================================================
+
+--- Espaço em Disco ---
+Filesystem      Size  Used Avail Use% Mounted on
+overlay        1007G  2.1G  954G   1% /
+
+--- Status do Apache ---
+Status: ONLINE
+
+--- Últimos Backups ---
+total 0
+-rw-r--r-- 1 root root 336 Jun 15 17:36 backup_iot_sensores_2026-06-15_17-36.tar.gz
+-rw-r--r-- 1 root root 339 Jun 15 17:39 backup_iot_sensores_2026-06-15_17-39.tar.gz
+
+--- Usuários e Permissões Principais ---
+drwxrwxr-x 7 root iot_admins 4096 Jun 15 17:37 /app/iot_monitor
+iot_admins:x:1001:
+
+--- Resumo de Logs ---
+--- Relatório de Monitoramento IoT (2026-06-15 17:36:30) ---
+Uso de CPU: 1.1%
+Uso de Memória: 24.7648%
+Uso de Disco: 1%
+[OK] Apache Dashboard em execução
+--- Relatório de Monitoramento IoT (2026-06-15 17:40:50) ---
+Uso de CPU: 2.2%
+Uso de Memória: 22.4729%
+Uso de Disco: 1%
+[OK] Apache Dashboard em execução
+====================================================

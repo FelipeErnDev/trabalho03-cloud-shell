@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  iot-monitor:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: iot-monitor-container
+    ports:
+      - "80:80"
+    volumes:
+      - ./scripts:/home/ubuntu/scripts
+      - ./source:/home/ubuntu/source
+      - ./source:/var/www/html_source
+      - ./backups:/home/ubuntu/backups
+      - ./logs:/home/ubuntu/logs
+      - ./evidencias:/home/ubuntu/evidencias
+      - iot_data:/app/iot_monitor
+    stdin_open: true
+    tty: true
+
+volumes:
+  iot_data:
