@@ -160,7 +160,7 @@ Isso iniciará o menu interativo, permitindo que você execute as tarefas de for
 
 ## DockerHub
 
-(Link para a imagem Docker publicada no DockerHub. Ex: `https://hub.docker.com/r/felipeern/iot-monitor`)
+(Link para a imagem Docker publicada no DockerHub. https://hub.docker.com/repository/docker/felipeerndev/trabalho03-iot/general)
 
 ## 
 
